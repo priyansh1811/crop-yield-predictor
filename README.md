@@ -169,15 +169,6 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 - Visualization improvements
 - Performance optimizations
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
 
 ## 🙏 Acknowledgments
 
@@ -185,13 +176,6 @@ This project is open source and available under the [MIT License](LICENSE).
 - Libraries: scikit-learn, pandas, numpy, matplotlib, seaborn
 - Community: Open source machine learning community
 
-## 📞 Contact
-
-If you have any questions or suggestions, please feel free to reach out:
-- Email: your.email@example.com
-- GitHub Issues: [Create an issue](https://github.com/yourusername/crop-yield-predictor/issues)
-
----
 
 ⭐ **Star this repository** if you found it helpful!
 
